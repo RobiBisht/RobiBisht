@@ -85,7 +85,7 @@ A collection of practical exercises and notes
 covering Linux, networking, and cybersecurity
 fundamentals.
 
-(Add repository link when the repository is ready.)
+([Repo Link](https://github.com/RobiBisht/offensive-security-notes))
 
 ## Currently Learning
 
