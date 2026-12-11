@@ -105,41 +105,6 @@ A Python-based network security monitoring application designed to monitor netwo
 
 ---
 
-### 🔐 Network Security Policy Labs
-
-Practical Linux security configuration and network security policy implementation exercises.
-
-**Topics Covered**
-- Password authentication policies
-- PAM configuration
-- Linux auditing with auditd
-- System logging with rsyslog
-- System security fundamentals
-
-[🔗 View Repository](https://github.com/RobiBisht/network-security-policy-labs)
-
-
-## Featured Projects
-
-### 1. NetGuard – Network Security Monitoring System
-
-A Python-based network security monitoring and
-analysis application.
-
-Features:
-- Network interface monitoring
-- Packet metadata capture
-- Traffic analysis
-- Security alert generation
-- SQLite database storage
-- PDF report generation
-- Web-based dashboard
-
-**Technologies:** Python, Flask, SQLite, Scapy
-
-Repository:
-https://github.com/RobiBisht/Network-Security-Monitor
-
 ### 2. Cybersecurity Learning Labs
 
 A collection of practical exercises and notes
