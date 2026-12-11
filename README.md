@@ -59,6 +59,29 @@ controlled lab exercises, and documenting my work.
 - VirtualBox
 - VS Code
 
+---
+
+## 🛠️ Technology Stack
+
+### Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp" />
+</p>
+
+### Operating Systems
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,kali" />
+</p>
+
+### Tools & Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,flask,sqlite" />
+</p>
+
+
 ## Featured Projects
 
 ### 1. NetGuard – Network Security Monitoring System
