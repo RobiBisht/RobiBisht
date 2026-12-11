@@ -105,7 +105,7 @@ achievements with their original credential links.)
 ## Connect With Me
 
 - GitHub: https://github.com/RobiBisht
-- LinkedIn: ADD_YOUR_LINKEDIN_URL
+- LinkedIn: https://www.linkedin.com/in/robibisht/
 
 ---
 
