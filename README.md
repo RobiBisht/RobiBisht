@@ -99,13 +99,20 @@ https://github.com/RobiBisht/offensive-security-notes
 
 ## Certifications & Achievements
 
-(Add only verified certifications and completed
-achievements with their original credential links.)
+## TRAINING & PROFESSIONAL DEVELOPMENT
+
+**Cisco Networking Academy – Introduction to Cybersecurity (2026)** | [[View Certificate](https://drive.google.com/file/d/1Hn6vJBMxg7t3Fx-Qng4Hv53PrEf04C3n)][[View Badge(https://drive.google.com/file/d/1BkYa38rWCmVwe01ucjlXzzKbvYyJjNr4)]
+
+**Cisco Networking Academy – Getting Started with Cisco Packet Tracer (2026)** | [View Certificate](http://drive.google.com/file/d/1H5GlLCHoQCvnO_kJVWNgNwlsEEsjBscO)
+
+**Cisco Networking Academy – Exploring Internet of Things with Cisco Packet Tracer (2026)** | [View Certificate](https://drive.google.com/file/d/1gljOywHNIlYbQE5EW9DsXGW2iJowljJ8)
+
+**Cisco Networking Academy – Exploring Networking with Cisco Packet Tracer (2026)** | [View Certificate](https://drive.google.com/file/d/1AIH9p-NBBOAQnbEhk1JcpVowN0la-Z7z)
 
 ## Connect With Me
 
 - GitHub: https://github.com/RobiBisht
-- LinkedIn: https://www.linkedin.com/in/robibisht/
+- LinkedIn: https://www.linkedin.com/in/robibisht
 
 ---
 
