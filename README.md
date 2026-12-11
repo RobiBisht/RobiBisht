@@ -82,6 +82,43 @@ controlled lab exercises, and documenting my work.
 </p>
 
 
+---
+
+## 🚀 Featured Projects
+
+### 🛡️ NetGuard – Network Security Monitoring and Analysis System
+
+A Python-based network security monitoring application designed to monitor network interfaces, capture packet metadata, analyze traffic patterns, and generate security alerts.
+
+**Key Features**
+- Network interface monitoring
+- Packet metadata capture using Scapy
+- Traffic pattern analysis
+- Security alert generation
+- SQLite database integration
+- PDF security report generation
+- Web-based monitoring dashboard
+
+**Technologies:** Python | Flask | SQLite | Scapy | HTML | CSS | JavaScript
+
+[🔗 View Repository](https://github.com/RobiBisht/Network-Security-Monitor)
+
+---
+
+### 🔐 Network Security Policy Labs
+
+Practical Linux security configuration and network security policy implementation exercises.
+
+**Topics Covered**
+- Password authentication policies
+- PAM configuration
+- Linux auditing with auditd
+- System logging with rsyslog
+- System security fundamentals
+
+[🔗 View Repository](https://github.com/RobiBisht/network-security-policy-labs)
+
+
 ## Featured Projects
 
 ### 1. NetGuard – Network Security Monitoring System
