@@ -34,9 +34,9 @@ controlled lab exercises, and documenting my work.
 ## Technical Skills
 
 **Programming**
-- Python (Intermediate)
-- Java (Basic)
-- C++ (Basic)
+- Python
+- Java
+- C++
 
 **Cybersecurity & Networking**
 - Network Monitoring
@@ -118,13 +118,10 @@ A Python-based network security monitoring application designed to monitor netwo
 
 **Cisco Networking Academy**
 
-Introduction to Cybersecurity (2026) [View Certificate](https://drive.google.com/file/d/1Hn6vJBMxg7t3Fx-Qng4Hv53PrEf04C3n/view) | [View Badge](https://drive.google.com/file/d/1BkYa38rWCmVwe01ucjlXzzKbvYyJjNr4/view)
-
-Getting Started with Cisco Packet Tracer (2026) [View Certificate](https://drive.google.com/file/d/1H5GlLCHoQCvnO_kJVWNgNwlsEEsjBscO/view)
-
-Exploring Internet of Things with Cisco Packet Tracer (2026) [View Certificate](https://drive.google.com/file/d/1gljOywHNIlYbQE5EW9DsXGW2iJowljJ8/view)
-
-Exploring Networking with Cisco Packet Tracer (2026) [View Certificate](https://drive.google.com/file/d/1AIH9p-NBBOAQnbEhk1JcpVowN0la-Z7z/view)
+- [Introduction to Cybersecurity (2026)](https://drive.google.com/file/d/1Hn6vJBMxg7t3Fx-Qng4Hv53PrEf04C3n) | [Badge](https://drive.google.com/file/d/1BkYa38rWCmVwe01ucjlXzzKbvYyJjNr4)
+- [Getting Started with Cisco Packet Tracer (2026)](https://drive.google.com/file/d/1H5GlLCHoQCvnO_kJVWNgNwlsEEsjBscO)
+- [Exploring Internet of Things with Cisco Packet Tracer (2026)](https://drive.google.com/file/d/1gljOywHNIlYbQE5EW9DsXGW2iJowljJ8)
+- [Exploring Networking with Cisco Packet Tracer (2026)](https://drive.google.com/file/d/1AIH9p-NBBOAQnbEhk1JcpVowN0la-Z7z)
 
 ## Connect With Me
 
