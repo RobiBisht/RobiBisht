@@ -99,7 +99,7 @@ https://github.com/RobiBisht/offensive-security-notes
 
 ## Certifications & Achievements
 
-## TRAINING & PROFESSIONAL DEVELOPMENT
+# TRAINING & PROFESSIONAL DEVELOPMENT
 
 **Cisco Networking Academy – Introduction to Cybersecurity (2026)** | [View Certificate](https://drive.google.com/file/d/1Hn6vJBMxg7t3Fx-Qng4Hv53PrEf04C3n)
 [View Badge](https://drive.google.com/file/d/1BkYa38rWCmVwe01ucjlXzzKbvYyJjNr4)
