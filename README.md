@@ -120,3 +120,9 @@ Exploring Networking with Cisco Packet Tracer (2026) [View Certificate](https://
 <p align="center">
   Always learning. Always building.
 </p>
+
+---
+
+## 📊 GitHub Metrics
+
+![GitHub Metrics](./github-metrics.svg)
