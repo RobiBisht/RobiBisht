@@ -1,16 +1,113 @@
-## Hi there 👋
 
-<!--
-**RobiBisht/RobiBisht** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Robi Bisht</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+  Cybersecurity Student | Network Security | Python
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Building practical cybersecurity projects,
+  exploring network security, and developing
+  technical skills through hands-on learning.
+</p>
+
+---
+
+## About Me
+
+I'm a BCA Cybersecurity student interested in
+understanding how computer systems, networks,
+and security technologies work.
+
+My current focus areas include:
+
+- Network Security and Monitoring
+- Cybersecurity Fundamentals
+- Linux and Windows Administration
+- Python Programming and Automation
+- Networking and Traffic Analysis
+- Security Monitoring and Analysis
+
+I enjoy learning by building projects, performing
+controlled lab exercises, and documenting my work.
+
+## Technical Skills
+
+**Programming**
+- Python
+- Java (Learning)
+
+**Cybersecurity & Networking**
+- Network Monitoring
+- Packet Analysis
+- TCP/IP Fundamentals
+- Security Fundamentals
+- Wireshark
+- Cisco Packet Tracer
+
+**Operating Systems**
+- Linux
+- Kali Linux
+- Windows
+
+**Tools & Technologies**
+- Git and GitHub
+- Flask
+- SQLite
+- Scapy
+- VirtualBox
+- VS Code
+
+## Featured Projects
+
+### 1. NetGuard – Network Security Monitoring System
+
+A Python-based network security monitoring and
+analysis application.
+
+Features:
+- Network interface monitoring
+- Packet metadata capture
+- Traffic analysis
+- Security alert generation
+- SQLite database storage
+- PDF report generation
+- Web-based dashboard
+
+**Technologies:** Python, Flask, SQLite, Scapy
+
+Repository:
+https://github.com/RobiBisht/Network-Security-Monitor
+
+### 2. Cybersecurity Learning Labs
+
+A collection of practical exercises and notes
+covering Linux, networking, and cybersecurity
+fundamentals.
+
+(Add repository link when the repository is ready.)
+
+## Currently Learning
+
+- Linux System Administration
+- Computer Networking
+- Python for Cybersecurity
+- Network Security Monitoring
+- Security Analysis Fundamentals
+- Git and GitHub Workflows
+
+## Certifications & Achievements
+
+(Add only verified certifications and completed
+achievements with their original credential links.)
+
+## Connect With Me
+
+- GitHub: https://github.com/RobiBisht
+- LinkedIn: ADD_YOUR_LINKEDIN_URL
+
+---
+
+<p align="center">
+  Always learning. Always building.
+</p>
