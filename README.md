@@ -34,8 +34,9 @@ controlled lab exercises, and documenting my work.
 ## Technical Skills
 
 **Programming**
-- Python
-- Java (Learning)
+- Python (Intermediate)
+- Java (Basic)
+- C++ (Basic)
 
 **Cybersecurity & Networking**
 - Network Monitoring
