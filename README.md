@@ -105,15 +105,6 @@ A Python-based network security monitoring application designed to monitor netwo
 
 ---
 
-### 2. Cybersecurity Learning Labs
-
-A collection of practical exercises and notes
-covering Linux, networking, and cybersecurity
-fundamentals.
-
-Repository:
-https://github.com/RobiBisht/offensive-security-notes
-
 ## Currently Learning
 
 - Linux System Administration
