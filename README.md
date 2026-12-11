@@ -98,17 +98,17 @@ https://github.com/RobiBisht/offensive-security-notes
 - Security Analysis Fundamentals
 - Git and GitHub Workflows
 
-## Certifications & Achievements
-
 ## Certifications & Professional Development
 
 **Cisco Networking Academy**
 
-- [Introduction to Cybersecurity](YOUR_CERTIFICATE_LINK) — 2026
-- [Getting Started with Cisco Packet Tracer](YOUR_CERTIFICATE_LINK) — 2026
-- [Exploring Internet of Things with Cisco Packet Tracer](YOUR_CERTIFICATE_LINK) — 2026
-- [Exploring Networking with Cisco Packet Tracer](YOUR_CERTIFICATE_LINK) — 2026
-- [Additional Completed Course – Replace with Actual Course Name](YOUR_CERTIFICATE_LINK) — 2026
+Introduction to Cybersecurity (2026) [View Certificate](https://drive.google.com/file/d/1Hn6vJBMxg7t3Fx-Qng4Hv53PrEf04C3n/view) | [View Badge](https://drive.google.com/file/d/1BkYa38rWCmVwe01ucjlXzzKbvYyJjNr4/view)
+
+Getting Started with Cisco Packet Tracer (2026) [View Certificate](https://drive.google.com/file/d/1H5GlLCHoQCvnO_kJVWNgNwlsEEsjBscO/view)
+
+Exploring Internet of Things with Cisco Packet Tracer (2026) [View Certificate](https://drive.google.com/file/d/1gljOywHNIlYbQE5EW9DsXGW2iJowljJ8/view)
+
+Exploring Networking with Cisco Packet Tracer (2026) [View Certificate](https://drive.google.com/file/d/1AIH9p-NBBOAQnbEhk1JcpVowN0la-Z7z/view)
 
 ## Connect With Me
 
